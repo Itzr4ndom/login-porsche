@@ -1,0 +1,140 @@
+@font-face {
+    font-family: 'porsche';
+    src: url("fonts/911porscha/911porschav3.ttf");
+}
+
+@font-face {
+    font-family: 'luma';
+    src: url('fonts/luma_prime/LumaPrime-FreeDemo.ttf');
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+#fantasma {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background-image: url("images/vermeikkkkk.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    filter: blur(15px);
+    transform: scale(1.1);
+}
+
+.logincard {
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 50px;
+    max-width: 250px;
+    max-height: auto;
+    padding: 40px 25px;
+    backdrop-filter: blur(12px);
+     -webkit-backdrop-filter: blur(12px);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+     color: white;
+     transition: all 0.2s ease;
+
+}
+
+.logincard:hover {
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bemvindo {
+    position: relative;
+    left: 60px;
+    display: flex;
+    justify-content:center;
+    font-family: 'porsche';
+    font-size: 40px;
+    color: white;
+}
+
+.font {
+    font-family: 'luma';
+}
+
+.btn {
+    font-family: 'porsche';
+    background-color: rgb(255, 0, 0);
+    color: white;
+    border-radius: 50px;
+    padding: 5px;
+    border: 0;
+    box-shadow: 10px;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background-color: rgb(103, 0, 0);
+    cursor: pointer;
+}
+
+#logo {
+    display: flex;
+    position: relative;
+    top: 75px;
+    left: 285px;
+    align-items: center;
+    justify-content: center;
+    max-width: 50px;
+    max-height: auto;
+    transition: all 0.2s ease;
+}
+
+
+.space {
+    background-color: rgba(0, 0, 0, 0.3);
+    border: none;
+    border-radius: 50px;
+    padding: 8px 18px;
+    transition: all 0.2s ease;
+}
+
+.space:hover {
+    transform: scale(1.1);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+#hdr {
+    transition: all 0.2s ease;
+}
+
+#hdr:hover {
+    transform: scale(1.1);
+}
+
+.rodape {
+    font-family: monospace;
+    position: relative;
+    top: 128px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
